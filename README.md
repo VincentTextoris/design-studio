@@ -13,3 +13,11 @@ Pas de compte, synchronisation, chiffrement applicatif, IA, import de documents 
 
 ## Tests
 Syntaxe JavaScript vérifiée avec node --check. Tests navigateur tentés via Chromium/Playwright, bloqués par la politique de navigation de l'environnement (ERR_BLOCKED_BY_ADMINISTRATOR). Validation fonctionnelle à effectuer : créer un projet, modifier nom/statut, vérifier checklist et mail, recharger, basculer entre projets, ajouter un lien et une expérimentation, exporter/importer JSON, vérifier sur mobile. Aucun déploiement effectué.
+
+## V0.2 — Learning Architecture (26/11/2026)
+- Migration du stockage V0.1 vers schéma 2, même clé localStorage. Export JSON recommandé avant mise à jour.
+- Parcours Create / Import / Adapt : choix du mode, saisie manuelle et association de liens ; pas d'extraction automatique.
+- Séances : original, prévu, réalisé, débrief, adapté ; historique par capture manuelle, consultation JSON, pas de restauration automatique.
+- ICF : six séances, bilan EXP-001 ajouté sans écraser les notes existantes. Les exemples agrégés sont publics dans le code.
+- Tests : migration sur fixture et idempotence réussies ; interactions navigateur, stockage réel et publication Pages non vérifiés.
+- Limites : stockage par navigateur, pas de serveur ni IA, pas de transfert de fichiers, pas de synchronisation.
