@@ -21,3 +21,12 @@ Syntaxe JavaScript vérifiée avec node --check. Tests navigateur tentés via Ch
 - ICF : six séances, bilan EXP-001 ajouté sans écraser les notes existantes. Les exemples agrégés sont publics dans le code.
 - Tests : migration sur fixture et idempotence réussies ; interactions navigateur, stockage réel et publication Pages non vérifiés.
 - Limites : stockage par navigateur, pas de serveur ni IA, pas de transfert de fichiers, pas de synchronisation.
+
+
+## V0.3.2 — Single Source of Truth (10/12/2026)
+- Calendrier : création unique des séances, durée brute dérivée des horaires ou saisie manuelle sans horaires, durée nette après pause.
+- Module Builder : durée en lecture seule, activités hors pause, avertissement si blocs Pause différents du calendrier.
+- Cadrage : valeurs calculées à partir des séances, anciennes valeurs conservées dans le JSON.
+- Export individuel compatible avec l’import de sauvegarde ; attention, l’import remplace tous les projets après confirmation. Ancien format individuel accepté.
+- Schéma 3 et clé de stockage inchangés. Export complet recommandé avant essai.
+- Validation : syntaxe JavaScript et huit assertions de logique réussies (durées, pauses, horaires invalides/incomplets, durée manuelle, import ancien format, bloc négatif). Tests navigateur, migration réelle, persistance, mobile et déploiement Pages non vérifiés.
